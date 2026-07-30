@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Bird - HTML CSS JS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-card">
+        <header class="header">
+          <div>
+            <p class="eyebrow">Arcade Challenge</p>
+            <h1>Flappy Bird</h1>
+          </div>
+          <div class="score-box">
+            <span>Score</span>
+            <strong id="scoreDisplay">0</strong>
+          </div>
+        </header>
+
+        <canvas id="gameCanvas" width="520" height="760"></canvas>
+
+        <div class="footer-bar">
+          <p>Tap, click, or press Space to flap.</p>
+          <button id="restartBtn" type="button">Restart</button>
+        </div>
+      </section>
+    </main>
+
+    <div id="overlay" class="overlay show">
+      <div class="overlay-card">
+        <h2 id="overlayTitle">Ready to fly?</h2>
+        <p id="overlayText">Start the game and dodge every pipe.</p>
+        <button id="startBtn" type="button">Start Game</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
